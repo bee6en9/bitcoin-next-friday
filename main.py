@@ -31,7 +31,8 @@ def pick_output_dir() -> Path:
 def emit_entry() -> Path:
     assert "\n" not in ENTRY_LINE, "entry must stay on one line"
     assert "$49,720" in ENTRY_LINE, "entry must carry one exact number"
-    assert len(ENTRY_LINE.encode("utf-8")) <= 199, "entry over 199 chars"
+    # The kit gate accepts 1 to 160 characters; stay inside it.
+    assert len(ENTRY_LINE.encode("utf-8")) <= 160, "entry over 160 chars"
     target_dir = pick_output_dir()
     target_dir.mkdir(parents=True, exist_ok=True)
     target_file = target_dir / "entry.txt"
