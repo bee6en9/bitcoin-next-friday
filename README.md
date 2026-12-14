@@ -7,13 +7,15 @@
 One exact Bitcoin number for Friday 18 December 2026 and the sharpest
 reason behind it, written to `/output/entry.txt` by `main.py`:
 
-> BTC $49,720 on Friday, Dec 18: spot ETFs just took in $571M to end a six-week, $7.78B outflow streak, and that returning bid meets thin holiday liquidity.
+> BTC $45,940 Friday, Dec 18: BoJ hikes to 1.50%, highest since 1995, into a market ETFs pulled $197M from Friday; yen carry unwinds first.
 
-The number is +4% from the roughly $47,800 spot on 13 December, short
-of the $50K shelf. The reason is the flow turn reported 12 December:
-U.S. spot Bitcoin ETFs took in a net $570.9M for the week, ending six
-straight outflow weeks that drained about $7.78B (The Block, citing
-SoSoValue).
+Resubmitted 14 December after round 1 ranked the first line 913 of
+5,250. Spot was about $47,100-47,335 on 14 December, so the call is
+about -2.5%. The $570.9M ETF inflow week to 11 December was
+front-loaded (+$809M Mon-Wed, then -$238M Thu-Fri after the Fed hike;
+The Block, citing SoSoValue, 12 December), and Friday 18 December
+carries the Bank of Japan decision, expected to hike to 1.50%, its
+highest since 1995.
 
 ## Run it
 
